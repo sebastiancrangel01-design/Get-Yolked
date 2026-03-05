@@ -8,12 +8,13 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "REPLACE_WITH_YOUR_API_KEY",
-  authDomain: "REPLACE_WITH_YOUR_AUTH_DOMAIN",
-  projectId: "REPLACE_WITH_YOUR_PROJECT_ID",
-  storageBucket: "REPLACE_WITH_YOUR_STORAGE_BUCKET",
-  messagingSenderId: "REPLACE_WITH_YOUR_MESSAGING_SENDER_ID",
-  appId: "REPLACE_WITH_YOUR_APP_ID"
+  const firebaseConfig = {
+  apiKey: "AIzaSyCIH2peyGbVOqHADGoNCukjC_EJzxC6Ocs",
+  authDomain: "get-yolked-b21c8.firebaseapp.com",
+  projectId: "get-yolked-b21c8",
+  storageBucket: "get-yolked-b21c8.firebasestorage.app",
+  messagingSenderId: "535469303916",
+  appId: "1:535469303916:web:306b8705a00e8c372d1049"
 };
 
 const app = initializeApp(firebaseConfig);
