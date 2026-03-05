@@ -8,7 +8,6 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  const firebaseConfig = {
   apiKey: "AIzaSyCIH2peyGbVOqHADGoNCukjC_EJzxC6Ocs",
   authDomain: "get-yolked-b21c8.firebaseapp.com",
   projectId: "get-yolked-b21c8",
